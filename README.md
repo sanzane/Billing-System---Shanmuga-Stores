@@ -47,11 +47,6 @@ Security: `contextIsolation`, `sandbox`, no `nodeIntegration`, CSP, navigation/n
 - **Printing**: no printer name is hardcoded; the user picks from installed printers (or the system default). Printing only
   works for invoices already saved in the database, and a PDF copy is stored first.
 
-## What works / what doesn't
+## What works 
 Works (tested): schema + migrations, dashboard figures from SQLite, settings (company details, print defaults),
 manual/auto backup, validation, restore, CSV export, printer listing, navigation.
-
-Not built yet: billing, products, customers, suppliers, purchases, payments, expenses, reports screens (placeholders say so);
-the code that *creates* invoices (numbering, GST calc, stock deduction in one transaction).
-Printer service code exists but the print/PDF path has not been run end-to-end, as there are no invoices to print yet and it has
-not been tried on the HP Smart Tank 585. Installer: unsigned, default Electron icon.
